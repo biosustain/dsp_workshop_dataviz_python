@@ -470,6 +470,7 @@ while many journals ask for figure sizes in centimeters.</p>
     <span class="n">cm</span> <span class="o">=</span> <span class="n">inches</span> <span class="o">*</span> <span class="mf">2.54</span>
     <span class="k">return</span> <span class="n">cm</span>
 
+
 <span class="k">def</span><span class="w"> </span><span class="nf">cm_to_inch</span><span class="p">(</span><span class="n">cm</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;Convert centimeters to inches.&quot;&quot;&quot;</span>
     <span class="n">inches</span> <span class="o">=</span> <span class="n">cm</span> <span class="o">/</span> <span class="mf">2.54</span>
@@ -498,10 +499,10 @@ Figures can also be a column-and-a-half where necessary (120–136 mm).</p>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">single_column_inch</span> <span class="o">=</span> <span class="n">cm_to_inch</span><span class="p">(</span><span class="n">single_column_cm</span><span class="p">)</span> <span class="c1"># 3.5 inches</span>
-<span class="n">double_column_inch</span> <span class="o">=</span> <span class="n">cm_to_inch</span><span class="p">(</span><span class="n">double_column_cm</span><span class="p">)</span> <span class="c1"># 7.2 inches</span>
-<span class="n">page_depth_inch</span> <span class="o">=</span> <span class="n">cm_to_inch</span><span class="p">(</span><span class="n">page_depth_cm</span><span class="p">)</span>    <span class="c1"># 9.72 inches</span>
-<span class="n">col_and_a_half_inch</span> <span class="o">=</span> <span class="n">cm_to_inch</span><span class="p">(</span><span class="n">col_and_a_half_cm</span><span class="p">)</span> <span class="c1"># 5.35 inches</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">single_column_inch</span> <span class="o">=</span> <span class="n">cm_to_inch</span><span class="p">(</span><span class="n">single_column_cm</span><span class="p">)</span>  <span class="c1"># 3.5 inches</span>
+<span class="n">double_column_inch</span> <span class="o">=</span> <span class="n">cm_to_inch</span><span class="p">(</span><span class="n">double_column_cm</span><span class="p">)</span>  <span class="c1"># 7.2 inches</span>
+<span class="n">page_depth_inch</span> <span class="o">=</span> <span class="n">cm_to_inch</span><span class="p">(</span><span class="n">page_depth_cm</span><span class="p">)</span>  <span class="c1"># 9.72 inches</span>
+<span class="n">col_and_a_half_inch</span> <span class="o">=</span> <span class="n">cm_to_inch</span><span class="p">(</span><span class="n">col_and_a_half_cm</span><span class="p">)</span>  <span class="c1"># 5.35 inches</span>
 
 <span class="c1"># Print the results</span>
 <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Single column width: </span><span class="si">{</span><span class="n">single_column_inch</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> inches&quot;</span><span class="p">)</span>

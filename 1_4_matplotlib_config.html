@@ -444,18 +444,19 @@
   <section class="tex2jax_ignore mathjax_ignore" id="matplotlib-configuration">
 <h1>Matplotlib Configuration<a class="headerlink" href="#matplotlib-configuration" title="Link to this heading">#</a></h1>
 <p>Matplotlib Runtime Configuration (rc) allows you to customize the default styles and
-behaviors of plots. The rcParams dictionary stores these settings,
-such as font sizes, line widths,and color schemes.
-You can modify rcParams directly in your code to change the appearance of all plots globally.
-Example: <code class="docutils literal notranslate"><span class="pre">mpl.rcParams['lines.linewidth']</span> <span class="pre">=</span> <span class="pre">2.0</span></code>
+behaviors of plots. The rcParams dictionary stores these settings, such as font sizes,
+line widths,and color schemes. You can modify rcParams directly in your code to change
+the appearance of all plots globally. Example: <code class="docutils literal notranslate"><span class="pre">mpl.rcParams['lines.linewidth']</span> <span class="pre">=</span> <span class="pre">2.0</span></code>
 You can also use style sheets or the ‘matplotlibrc’ file for persistent configuration.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.font_manager</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="n">matplotlib</span><span class="o">.</span><span class="n">rcParams</span><span class="p">[</span><span class="s1">&#39;font.size&#39;</span><span class="p">])</span>  <span class="c1"># Default font size (usually &#39;medium&#39;)</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">matplotlib</span><span class="o">.</span><span class="n">font_manager</span><span class="o">.</span><span class="n">font_scalings</span><span class="p">)</span>  <span class="c1"># Shows the scaling factors for each size keyword</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">matplotlib</span><span class="o">.</span><span class="n">rcParams</span><span class="p">[</span><span class="s2">&quot;font.size&quot;</span><span class="p">])</span>  <span class="c1"># Default font size (usually &#39;medium&#39;)</span>
+<span class="nb">print</span><span class="p">(</span>
+    <span class="n">matplotlib</span><span class="o">.</span><span class="n">font_manager</span><span class="o">.</span><span class="n">font_scalings</span>
+<span class="p">)</span>  <span class="c1"># Shows the scaling factors for each size keyword</span>
 </pre></div>
 </div>
 </div>
@@ -466,12 +467,12 @@ You can also use style sheets or the ‘matplotlibrc’ file for persistent conf
 </div>
 </div>
 </div>
-<p>Find the full list of rcParams you can modify
-See the documentation [here] and specifically
+<p>Find the full list of rcParams you can modify See the documentation
+[here] and specifically
 <a class="reference external" href="https://matplotlib.org/stable/api/matplotlib_configuration_api.html#matplotlib.rcParams" rel="noreferrer" target="_blank"><code class="docutils literal notranslate"><span class="pre">rcParams</span></code></a>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">matplotlib</span><span class="o">.</span><span class="n">rcParams</span><span class="p">[</span><span class="s1">&#39;font.size&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">14</span>  <span class="c1"># Set a new default font size</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">matplotlib</span><span class="o">.</span><span class="n">rcParams</span><span class="p">[</span><span class="s2">&quot;font.size&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">14</span>  <span class="c1"># Set a new default font size</span>
 </pre></div>
 </div>
 </div>
